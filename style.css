@@ -1,0 +1,92 @@
+body {
+  width: 793px;
+  font-family: "Roboto", sans-serif;
+}
+
+header {
+  background-color: #4a4f56;
+  color: #ff8984;
+  padding-top: 19px;
+  padding-bottom: 12px;
+  text-align: center;
+
+  h1 {
+    font-weight: 700;
+    font-size: 24px;
+    margin: auto;
+    margin-bottom: 4px;
+  }
+
+  p {
+    font-weight: 400;
+    font-size: 16px;
+  }
+}
+
+main {
+  background-color: #3b3f45;
+  padding-top: 20px;
+  padding-bottom: 45px;
+}
+
+div {
+  width: 534px;
+  color: #fff;
+  margin: auto;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+div:nth-of-type(odd) {
+  background-color: #88839e;
+}
+
+div:nth-of-type(even) {
+  background-color: #7a7593;
+}
+
+div:nth-of-type(2) {
+  color: #9b96ac;
+}
+
+div:nth-of-type(4) {
+  background-color: #625e77;
+  border-top: 3px solid #fff;
+  border-bottom: 3px solid #fff;
+}
+
+div:nth-of-type(6) {
+  color: #9b96ac;
+}
+
+sup {
+  font-size: 11px;
+  margin-left: 3px;
+}
+
+div:hover {
+  border: 1px solid #120be7;
+}
+
+input {
+  width: 19px;
+  height: 19px;
+  margin-top: 12px;
+  margin-bottom: 14px;
+  margin-left: 12px;
+}
+label {
+  margin-left: 16px;
+}
+
+.wish {
+  margin-top: 45px;
+  color: #ff8984;
+  text-align: center;
+}
+
+div.wish {
+  background-color: #4a4f56;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
